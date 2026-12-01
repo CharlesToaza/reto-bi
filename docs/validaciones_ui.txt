@@ -1,0 +1,16 @@
+Prueba de interfaz (Playwright) · 2026-12-01T04:52:48.127Z
+OK    Carga inicial (Base): 74 evaluados y 3 recomendados
+OK    Se dibujan al menos 5 lienzos de gráficos (4 gráficos + comparación)
+OK    Escenario 2 (Cambio): 4 recomendados y 7 populares sin mantenimiento
+OK    Simulador U_DIAS=730: original 3, simulada 4 (3 / 4+1)
+OK    Se muestra «Simulación activa» en la cabecera
+OK    Restablecer devuelve la simulación a los valores originales
+OK    Selección sin resultados: KPIs en 0 y mensaje «Sin resultados»
+OK    Restablecer filtros vuelve a la vista general (74)
+OK    Filtro «Sin dato de descargas»: 57 proyectos
+OK    Drill-down: clic en la primera fila abre el detalle de pipenv
+OK    Escape cierra el detalle
+OK    Comparación Base vs. Conservación: «La decisión se conserva»
+OK    Comparación Base vs. Cambio: entra neon-api
+OK    Móvil (390 px): sin desbordamiento horizontal
+OK    Sin errores de consola ni excepciones (0)

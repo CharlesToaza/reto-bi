@@ -1,0 +1,14 @@
+# Secretos y entorno
+.env
+*.pem
+# Dependencias y compilados
+node_modules/
+frontend/dist/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
